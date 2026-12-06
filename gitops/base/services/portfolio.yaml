@@ -28,7 +28,7 @@ spec:
         fsGroup: 65532
       containers:
       - name: portfolio
-        image: ghcr.io/max-imalgutaussehend/site-maxrommel@sha256:5138911b0528b71c03c2f023ef3d0999ba5d40ad8e6ad0680d5cd0f91afc59ce
+        image: ghcr.io/max-imalgutaussehend/site-maxrommel@sha256:7fea00780558764ec272852a39eaef14b431fb2b4fab763c1ecf9ae33f5e734d
         ports:
         - name: http
           containerPort: 8080
