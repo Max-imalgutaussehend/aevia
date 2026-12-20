@@ -72,7 +72,7 @@ services:
       NODES_EXCLUDE: '["n8n-nodes-base.readWriteFile","n8n-nodes-base.executeCommand"]'
 
   - name: portfolio
-    image: ghcr.io/max-imalgutaussehend/site-maxrommel@sha256:aa94955c7434c5c662791d753726fd4eda1873f1836e969f5b8abddac401e639
+    image: ghcr.io/max-imalgutaussehend/site-maxrommel@sha256:4cc6132d9e1fb2397bc48999d62bceab160f3721c5a394a144ea3523b5590952
     type: application
     description: "Static personal site on the bare domain"
     port: 8080
